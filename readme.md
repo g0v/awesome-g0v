@@ -144,6 +144,7 @@
 - [amis-francais](https://github.com/miaoski/amis-francais) - 阿美語萌典 (潘世光版本，含切豆腐)
 - [moe](https://github.com/audreyt/moe) - 萌典字宙反應爐
 - [nsc-projects](https://github.com/g0v/nsc-projects) - 國科會計畫補助學校金額
+- [taoyuan-childcare-map](https://github.com/keng1304/taoyuan-childcare-map) - 桃園托育地圖：開放資料驅動的托嬰資源地圖（評鑑、收費、名額），白牌設計可 fork 至其他縣市。
 
 ### 經濟活動（生產及各類執照、不動產與金融、國際貿易）
 
